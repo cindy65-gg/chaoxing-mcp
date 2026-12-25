@@ -47,7 +47,7 @@ async def health():
     return {"status": "ok"}
 
 
-GET@app.post("/mcp")
+@app.post("/mcp")
 async def mcp(request: Request):
 
     if not API_TOKEN:
